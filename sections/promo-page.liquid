@@ -1,0 +1,32 @@
+<div class="promo-section">
+    <h1>{{ section.settings.title }}</h1>
+    <div class="countdown-wrapper">
+        <span class="countdown-label">fall exclusive ends in:</span>
+        <span id="countdown"></span>
+    </div>
+    <div class="scratch-container">
+        <canvas id="scratch-canvas" width="350px" height="350px"/>
+        <div id="prize"></div>
+    </div>
+    <div class="promo-actions"></div>
+</div>
+
+{% schema %}
+{
+  "name": "Promo Page",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Unlock your frazzled fall gifts..."
+    }
+  ],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Promo Page"
+    }
+  ]
+}
+{% endschema %}
